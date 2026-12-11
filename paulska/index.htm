@@ -223,33 +223,37 @@ fbq('track', 'PageView');
 <h2 align="center">Paul Ska</h2>
 <p><em>11 décembre / December 11, 2026</em></p>
 
-<!--
-  =====================================================================
-  SORTIE AUTOMATIQUE / AUTOMATIC RELEASE
-  Avant le 11 décembre 2026 (minuit, heure de Québec), la page affiche la
-  pochette et le bouton de pré-sauvegarde LANDR.
-  À partir de minuit, elle bascule toute seule vers le lecteur Bandcamp et affiche les boutons Bandcamp et Streaming.
-  Pour afficher le lecteur Bandcamp intégré, il suffit d'inscrire le numéro
-  de piste Bandcamp dans BANDCAMP_TRACK_ID (plus bas). Tant qu'il est vide,
-  la page affiche plutôt un bouton vers la page Bandcamp.
-  =====================================================================
--->
 <div style="text-align:center;">
-  <div style="background-color:#333; max-width: 400px; display: inline-block; margin: 0 auto; padding-bottom: 10px;">
-    <h2 style="color:#F00;" id="ps-listen-title">Pré-sauvegarde / Pre-save :</h2>
-    <div id="ps-player">
-      <img src="RJMF-PAULSKA.jpg" alt="Paul Ska - Single Cover" width="350" height="350" style="max-width:100%; height:auto;" /><br />
-      <a href="https://release.landr.com/paulska" class="ps-big-button" id="ps-main-link">Pré-sauvegarde / écoute Paul Ska</a>
-    </div>
+  <div style="background-color:#333; max-width: 400px; display: inline-block; margin: 0 auto;">
+    <h2 style="color:#F00;">Listen / Écoutez :</h2>
+    <iframe style="border: 0; width: 350px; max-width:100%; height: 442px;" src="https://bandcamp.com/EmbeddedPlayer/album=1121456545/size=large/bgcol=333333/linkcol=0f91ff/tracklist=false/transparent=true/" seamless><a href="https://rustyjazmotorfunk.bandcamp.com/album/paul-ska">Paul Ska by Rusty Jaz MotorFunk</a></iframe>
   </div>
 </div>
 
-<div id="buy_buttons" style="display:none;">
-  <div class="bb_label" style="text-align:center;"> Get it! / Obtenir : </div>
+<div id="buy_buttons">
+  <div class="bb_label" style="text-align:center;"> Get it! / Obtenir le single : </div>
 
-  <a href="https://release.landr.com/paulska" class="buy_button_link service_landr" title="Toutes les plateformes / All platforms"> <span class="bb_link_icon"> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1014 17V7h4V3h-6z"/></svg> </span> <span class="bb_link_label"> Streaming </span> </a>
+  <a href="https://open.spotify.com/album/5crZX8UW7seSu7t7OjnzsC" class="buy_button_link service_spotify" title="Spotify"> <span class="bb_link_icon"> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30">
+  <path d="M13.894 1.056c-4.584.4-8.563 2.873-10.909 6.783-1.036 1.725-1.645 3.554-1.909 5.723-.076.62-.064 2.37.024 3.042.416 3.297 1.825 6.147 4.151 8.404a13.923 13.923 0 008.463 3.902c1.024.092 2.625.032 3.634-.14 5.82-1 10.416-5.595 11.417-11.414.172-1.008.232-2.61.14-3.634-.372-4.026-2.458-7.672-5.764-10.069-1.874-1.36-4.04-2.213-6.405-2.521-.717-.092-2.182-.132-2.842-.076zm1.16 7.444c3.395.268 6.193.976 8.587 2.169 1.185.592 1.385.764 1.525 1.32.152.589-.136 1.185-.7 1.461-.193.096-.273.112-.565.112h-.34l-.56-.304c-2.21-1.196-4.7-1.873-7.986-2.165-.777-.068-3.363-.068-4.124 0-1.325.12-2.485.316-3.518.592-.837.228-1.25.172-1.65-.228A1.287 1.287 0 015.677 9.7c.252-.284.468-.376 1.349-.6 1.385-.352 2.898-.56 4.767-.656.496-.024 2.706.012 3.263.056zm-.664 4.802c2.97.252 5.82 1.1 8.05 2.405.484.28.677.48.765.789.16.544-.16 1.156-.693 1.332a1.48 1.48 0 01-.404.028c-.248-.012-.312-.04-.889-.36-1.265-.704-2.474-1.168-4.03-1.549-2.92-.716-6.242-.724-8.9-.02-.82.22-.844.225-1.056.197a1.045 1.045 0 01-.809-.549c-.1-.18-.116-.256-.116-.512 0-.26.016-.328.124-.52.18-.316.368-.444.88-.593 1.218-.356 2.699-.6 4.164-.688.68-.04 2.202-.02 2.914.04zm.344 4.582c2.218.237 4.155.845 5.98 1.873.637.36.805.577.777 1.013-.02.336-.164.552-.472.708-.34.176-.516.144-1.149-.216-3.15-1.78-6.93-2.197-11.484-1.257-.465.097-.689.125-.801.105-.44-.085-.697-.393-.697-.845 0-.356.149-.608.44-.76.385-.196 2.763-.58 4.224-.68.716-.049 2.482-.017 3.182.06z"></path>
+  </svg> </span> <span class="bb_link_label"> Spotify </span> </a>
 
-  <a href="https://rustyjazmotorfunk.bandcamp.com/" class="buy_button_link service_bandcamp" id="ps-bandcamp-button" title="Bandcamp"> <span class="bb_link_icon"> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 18.75l7.437-13.5H24l-7.438 13.5H0z"/></svg> </span> <span class="bb_link_label"> Bandcamp </span> </a>
+  <a href="https://music.apple.com/ca/album/paul-ska-single/6834883563" class="buy_button_link service_applemusic" title="Apple Music"> <span class="bb_link_icon"> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="social_media_svg" pointer-events="bounding-box">
+  <path d="M395.748 272.046c-.646-64.841 52.88-95.938 55.271-97.483-30.075-44.01-76.925-50.039-93.62-50.736-39.871-4.037-77.798 23.474-98.033 23.474-20.184 0-51.409-22.877-84.476-22.276-43.458.646-83.529 25.269-105.906 64.19-45.152 78.35-11.563 194.42 32.445 257.963 21.504 31.104 47.146 66.038 80.813 64.79 32.421-1.294 44.681-20.979 83.878-20.979 39.196 0 50.215 20.979 84.524 20.335 34.888-.648 56.991-31.699 78.347-62.898 24.694-36.084 34.862-71.019 35.462-72.812-.775-.354-68.031-26.119-68.705-103.568zM331.28 81.761C349.149 60.082 361.21 30.005 357.92 0c-25.739 1.048-56.938 17.145-75.405 38.775-16.57 19.188-31.075 49.813-27.188 79.218 28.734 2.242 58.065-14.602 75.953-36.232z"></path>
+  </svg> </span> <span class="bb_link_label"> Apple Music </span> </a>
+
+  <a href="https://itunes.apple.com/ca/album/6834883563" class="buy_button_link service_itunes" title="iTunes"> <span class="bb_link_icon"> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28.188 28.195" class="social_media_svg" pointer-events="bounding-box">
+  <path d="M28.187 7.195c-.001-.867-.076-1.728-.282-2.574-.372-1.536-1.247-2.713-2.561-3.573A5.869 5.869 0 0023.14.193a12.446 12.446 0 00-1.838-.177c-.048-.002-.098-.009-.146-.014H7.032l-.534.03c-.878.05-1.75.146-2.575.472C2.351 1.126 1.219 2.21.555 3.768.33 4.296.212 4.856.129 5.423c-.067.46-.105.922-.118 1.387-.001.036-.009.072-.012.108v14.359l.03.498c.059.957.181 1.908.584 2.787.764 1.668 2.041 2.764 3.799 3.291.495.149 1.005.22 1.519.268a20.62 20.62 0 001.957.072c4.319 0 8.638 0 12.957-.002.617 0 1.231-.039 1.844-.116.967-.124 1.876-.412 2.697-.952a5.919 5.919 0 002.208-2.594c.219-.495.344-1.021.434-1.555.134-.793.163-1.595.162-2.397-.002-4.461.001-8.921-.003-13.382m-7.545 4.687c0 2.237.001 4.474-.001 6.71 0 .49-.067.971-.285 1.417-.339.694-.894 1.13-1.63 1.339-.41.117-.829.184-1.256.203a2.193 2.193 0 01-2.284-1.804 2.208 2.208 0 011.221-2.374c.38-.188.786-.293 1.196-.381.444-.096.89-.18 1.332-.282.322-.074.537-.271.6-.606.015-.074.021-.151.021-.227.001-2.132.001-4.263-.001-6.394a.88.88 0 00-.03-.217c-.046-.177-.175-.285-.357-.275a4.05 4.05 0 00-.558.078c-.893.176-1.785.357-2.677.537l-2.734.552-1.614.326c-.019.004-.038.01-.056.015-.325.09-.443.239-.458.575-.002.051-.001.102-.001.154-.001 3.056 0 6.113-.002 9.168 0 .494-.055.982-.253 1.441-.327.754-.905 1.223-1.685 1.45a5.202 5.202 0 01-1.263.202c-1.126.042-2.061-.706-2.254-1.814-.167-.955.27-1.98 1.354-2.439.419-.176.859-.273 1.301-.365.337-.071.675-.135 1.011-.207.449-.098.684-.38.703-.839.002-.06.001-.117.001-.177 0-3.477 0-6.955.002-10.432 0-.145.015-.294.049-.435.082-.335.321-.526.641-.609.3-.078.605-.132.909-.194l2.583-.52 2.669-.539c.786-.159 1.572-.32 2.36-.475.258-.051.52-.103.78-.124.364-.029.614.2.651.566.009.087.014.175.014.263.002 2.245.002 4.489.001 6.733z"></path>
+  </svg> </span> <span class="bb_link_label"> iTunes </span> </a>
+
+  <a href="https://www.deezer.com/album/1146994841" class="buy_button_link service_deezer" title="Deezer"> <span class="bb_link_icon"> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 97.848 97.848" class="social_media_svg" pointer-events="bounding-box">
+  <path d="M0 70.818h17.838v5.406H0zM0 63.791h17.838v5.408H0zM0 56.764h17.838v5.408H0zM0 49.736h17.838v5.405H0zM0 42.709h17.838v5.404H0zM20.001 70.818h17.84v5.406h-17.84zM20.001 63.791h17.84v5.408h-17.84zM20.001 56.764h17.84v5.408h-17.84zM40.004 70.818h17.84v5.406h-17.84zM40.004 63.791h17.84v5.408h-17.84zM40.004 56.764h17.84v5.408h-17.84zM40.004 49.736h17.84v5.405h-17.84zM40.004 42.709h17.84v5.404h-17.84zM40.004 35.68h17.84v5.406h-17.84zM40.004 28.653h17.84v5.407h-17.84zM60.005 70.818h17.841v5.406H60.005zM60.005 63.791h17.841v5.408H60.005zM60.005 56.764h17.841v5.408H60.005zM60.005 49.736h17.841v5.405H60.005zM60.005 42.709h17.841v5.404H60.005zM80.008 70.818h17.84v5.406h-17.84zM80.008 63.791h17.84v5.408h-17.84zM80.008 56.762h17.84v5.406h-17.84zM80.008 49.736h17.84v5.406h-17.84zM80.008 42.707h17.84v5.407h-17.84zM80.008 35.681h17.84v5.404h-17.84zM80.008 28.652h17.84v5.404h-17.84zM80.008 21.623h17.84v5.406h-17.84z"></path>
+</svg> </span> <span class="bb_link_label"> Deezer </span> </a>
+
+  <a href="https://listen.tidal.com/album/579150846" class="buy_button_link service_tidal" title="Tidal"> <span class="bb_link_icon"> <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title/><path d="M12.012 3.992L8.008 7.996 4.004 3.992 0 7.996 4.004 12l4.004-4.004L12.012 12l-4.004 4.004 4.004 4.004 4.004-4.004L12.012 12l4.004-4.004-4.004-4.004zM16.042 7.996l3.979-3.979L24 7.996l-3.979 3.979z"/></svg> </span> <span class="bb_link_label"> Tidal </span> </a>
+
+  <a href="https://music.youtube.com/playlist?list=OLAK5uy_kYZ0_VVd-K4WNL0jXSSY7dYJNqzo2klRE" class="buy_button_link service_youtubemusic" title="YouTube Music"> <span class="bb_link_icon"> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 0C5.376 0 0 5.376 0 12s5.376 12 12 12 12-5.376 12-12S18.624 0 12 0zm0 19.104c-3.924 0-7.104-3.18-7.104-7.104S8.076 4.896 12 4.896s7.104 3.18 7.104 7.104-3.18 7.104-7.104 7.104zm0-13.332c-3.432 0-6.228 2.796-6.228 6.228S8.568 18.228 12 18.228s6.228-2.796 6.228-6.228S15.432 5.772 12 5.772zM9.684 15.54V8.46L15.816 12l-6.132 3.54z"/></svg> </span> <span class="bb_link_label"> YouTube Music </span> </a>
+
+  <a href="https://rustyjazmotorfunk.bandcamp.com/album/paul-ska" class="buy_button_link service_bandcamp" title="Bandcamp"> <span class="bb_link_icon"> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 18.75l7.437-13.5H24l-7.438 13.5H0z"/></svg> </span> <span class="bb_link_label"> Bandcamp </span> </a>
 </div>
 
 <div style="text-align:center;">
@@ -283,36 +287,11 @@ fbq('track', 'PageView');
 </script>
 
 <script>
-// ---- Réglages de la sortie / Release settings ----
-var RELEASE_DATE = new Date("2026-12-11T00:00:00-05:00"); // minuit, heure de Québec
-var PREMIERE_END = new Date("2026-12-11T21:00:00-05:00"); // cache la note « Première » ensuite
-var BANDCAMP_TRACK_ID = "";   // ex. "1234567890" (numéro du code d'intégration Bandcamp)
-var BANDCAMP_URL = "https://rustyjazmotorfunk.bandcamp.com/track/paul-ska";
-// ---------------------------------------------------
-(function () {
-  var now = new Date();
-  if (now >= PREMIERE_END) {
-    var note = document.getElementById("ps-premiere-note");
-    if (note) note.style.display = "none";
-  }
-  if (now < RELEASE_DATE) return; // avant la sortie : on garde la pré-sauvegarde
-
-  document.getElementById("ps-listen-title").innerHTML = "Listen / Écoutez :";
-  document.getElementById("buy_buttons").style.display = "inline-block";
-  document.getElementById("ps-bandcamp-button").href = BANDCAMP_URL;
-
-  var player = document.getElementById("ps-player");
-  if (BANDCAMP_TRACK_ID) {
-    player.innerHTML = '<iframe style="border: 0; width: 350px; height: 442px;" ' +
-      'src="https://bandcamp.com/EmbeddedPlayer/track=' + BANDCAMP_TRACK_ID +
-      '/size=large/bgcol=333333/linkcol=0f91ff/tracklist=false/transparent=true/" seamless>' +
-      '<a href="' + BANDCAMP_URL + '">Paul Ska by/par Rusty Jaz MotorFunk</a></iframe>';
-  } else {
-    var link = document.getElementById("ps-main-link");
-    link.href = BANDCAMP_URL;
-    link.innerHTML = "Écouter sur Bandcamp / Listen";
-  }
-})();
+// Cache la note « Première » après le 11 déc. 2026, 21 h (heure de Québec)
+if (new Date() >= new Date("2026-12-11T21:00:00-05:00")) {
+  var note = document.getElementById("ps-premiere-note");
+  if (note) note.style.display = "none";
+}
 </script>
 
 <section id="artist_links" class="hnalbum__artist-links"> 
